@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- SEO: the title and description appear in Google results. Change them per page. -->
+  <title>Gallery | LIKHAYA Bed & Breakfast</title>
+  <meta name="description" content="Photos of LIKHAYA Bed & Breakfast: bedrooms, lounge and signage.">
+  <meta property="og:title" content="Gallery | LIKHAYA Bed & Breakfast">
+  <meta property="og:image" content="images/sign.jpg">
+  <link rel="icon" href="images/logo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== TOP MENU (same on every page) ===== -->
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/logo.jpg" alt="">
+      <span><b>LIKHAYA</b>Bed &amp; Breakfast</span>
+    </a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+      <a class="btn gold" href="booking.html">Book your stay</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Exterior</h2>
+      <!-- To add a photo: copy one line below, change both image paths and the description. -->
+      <div class="grid">
+        <button class="shot" data-src="images/sign.jpg" data-alt="LIKHAYA Bed &amp; Breakfast signboard"><img src="images/sign.jpg" alt="LIKHAYA Bed &amp; Breakfast signboard" loading="lazy"></button>
+      </div>
+    </section>
+    <section class="sage">
+      <h2>Bedrooms</h2>
+      <!-- To add a photo: copy one line below, change both image paths and the description. -->
+      <div class="grid">
+        <button class="shot" data-src="images/room-teal.jpg" data-alt="Bedroom with teal headboard"><img src="images/room-teal.jpg" alt="Bedroom with teal headboard" loading="lazy"></button>
+        <button class="shot" data-src="images/room-copper.jpg" data-alt="Bedroom with copper headboard"><img src="images/room-copper.jpg" alt="Bedroom with copper headboard" loading="lazy"></button>
+        <button class="shot" data-src="images/room-grey.jpg" data-alt="Bedroom with grey headboard"><img src="images/room-grey.jpg" alt="Bedroom with grey headboard" loading="lazy"></button>
+      </div>
+    </section>
+    <section>
+      <h2>Common areas</h2>
+      <!-- To add a photo: copy one line below, change both image paths and the description. -->
+      <div class="grid">
+        <button class="shot" data-src="images/lounge.jpg" data-alt="Lounge with LIKHAYA banner"><img src="images/lounge.jpg" alt="Lounge with LIKHAYA banner" loading="lazy"></button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer>
+    <b>LIKHAYA Bed &amp; Breakfast</b>
+    <p>Msawawa Location, Ngcobo, 5050, Eastern Cape, South Africa</p>
+    <p>
+      <a href="tel:+27723255877">072 3255 877</a> ·
+      <a href="mailto:likhayabnb@gmail.com">likhayabnb@gmail.com</a> ·
+      <a href="https://www.facebook.com/search/top?q=Likhaya%20BnB" target="_blank" rel="noopener">Facebook</a>
+    </p>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a class="float" href="https://wa.me/27723255877?text=Hello%20LIKHAYA%20B%26B%2C%20I%20would%20like%20to%20enquire%20about%20a%20booking." target="_blank" rel="noopener">WhatsApp us</a>
+
+  <!-- Photo viewer (used by the gallery) -->
+  <dialog id="box"><button>Close</button><img alt=""></dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

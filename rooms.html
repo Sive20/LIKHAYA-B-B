@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- SEO: the title and description appear in Google results. Change them per page. -->
+  <title>Rooms | LIKHAYA Bed & Breakfast</title>
+  <meta name="description" content="Rooms at LIKHAYA Bed & Breakfast, Ngcobo. Send an enquiry to check availability.">
+  <meta property="og:title" content="Rooms | LIKHAYA Bed & Breakfast">
+  <meta property="og:image" content="images/sign.jpg">
+  <link rel="icon" href="images/logo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== TOP MENU (same on every page) ===== -->
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/logo.jpg" alt="">
+      <span><b>LIKHAYA</b>Bed &amp; Breakfast</span>
+    </a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="rooms.html" aria-current="page">Rooms</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+      <a class="btn gold" href="booking.html">Book your stay</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Rooms</h2>
+      <!-- ROOMS: to edit a room, change its name, photo file, text and details below. -->
+      <div class="grid">
+        <article class="card">
+          <img src="images/room-teal.jpg" alt="Teal Room" loading="lazy">
+          <div>
+            <h3>Teal Room</h3>
+            <p>Teal headboard, green feature wall and gold-framed mirrors.</p>
+            <p>
+              Guests: To be confirmed<br>
+              Beds: To be confirmed<br>
+              Amenities: To be confirmed<br>
+              Price on request<br>
+              <b>Availability on request</b>
+            </p>
+            <a class="btn" href="booking.html?room=Teal+Room">Book now</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/room-copper.jpg" alt="Copper Room" loading="lazy">
+          <div>
+            <h3>Copper Room</h3>
+            <p>Copper headboard against a deep green wall, with bedside tables.</p>
+            <p>
+              Guests: To be confirmed<br>
+              Beds: To be confirmed<br>
+              Amenities: To be confirmed<br>
+              Price on request<br>
+              <b>Availability on request</b>
+            </p>
+            <a class="btn" href="booking.html?room=Copper+Room">Book now</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/room-grey.jpg" alt="Grey Room" loading="lazy">
+          <div>
+            <h3>Grey Room</h3>
+            <p>Grey buttoned headboard with teal cushions.</p>
+            <p>
+              Guests: To be confirmed<br>
+              Beds: To be confirmed<br>
+              Amenities: To be confirmed<br>
+              Price on request<br>
+              <b>Availability on request</b>
+            </p>
+            <a class="btn" href="booking.html?room=Grey+Room">Book now</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sage">
+      <h2>Planning a visit to Ngcobo?</h2>
+      <p>Send us your dates and we will check availability.</p>
+      <div class="row">
+        <a class="btn gold" href="booking.html">Book your stay</a>
+        <a class="btn" href="https://wa.me/27723255877?text=Hello%20LIKHAYA%20B%26B%2C%20I%20would%20like%20to%20enquire%20about%20a%20booking." target="_blank" rel="noopener">Book on WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer>
+    <b>LIKHAYA Bed &amp; Breakfast</b>
+    <p>Msawawa Location, Ngcobo, 5050, Eastern Cape, South Africa</p>
+    <p>
+      <a href="tel:+27723255877">072 3255 877</a> ·
+      <a href="mailto:likhayabnb@gmail.com">likhayabnb@gmail.com</a> ·
+      <a href="https://www.facebook.com/search/top?q=Likhaya%20BnB" target="_blank" rel="noopener">Facebook</a>
+    </p>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a class="float" href="https://wa.me/27723255877?text=Hello%20LIKHAYA%20B%26B%2C%20I%20would%20like%20to%20enquire%20about%20a%20booking." target="_blank" rel="noopener">WhatsApp us</a>
+
+  <!-- Photo viewer (used by the gallery) -->
+  <dialog id="box"><button>Close</button><img alt=""></dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

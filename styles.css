@@ -1,0 +1,27 @@
+:root{--forest:#14492b;--sage:#e3ece0;--gold:#c2a053;--ink:#26332b}
+*{box-sizing:border-box}body{margin:0;font:400 16px/1.7 Montserrat,system-ui,sans-serif;color:var(--ink);background:#fff}
+img{max-width:100%}a{color:var(--forest)}h1,h2,h3{color:var(--forest);line-height:1.2;margin:0 0 .6em}h1{font-size:clamp(2rem,6vw,3.8rem);font-weight:800}h2{font-size:clamp(1.5rem,3.5vw,2.2rem)}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:3px solid var(--forest);display:flex;justify-content:space-between;align-items:center;padding:8px 5%;flex-wrap:wrap}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;font-size:.75rem}.brand img{width:52px}.brand b{display:block;font-size:1.3rem;font-weight:800}
+nav{display:flex;gap:18px;align-items:center}nav a{text-decoration:none;font-weight:500;font-size:.9rem}nav a[aria-current]{border-bottom:2px solid var(--gold)}#menu{display:none}
+.btn,button{display:inline-block;background:var(--forest);color:#fff;border:0;border-radius:40px;padding:11px 22px;font:700 .9rem Montserrat,sans-serif;text-decoration:none;cursor:pointer;transition:filter .2s}.btn:hover,button:hover{filter:brightness(1.15)}
+.gold{background:var(--gold);color:#102b1b!important}.row{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:56px 6%}.sage{background:var(--sage)}
+/* triangle motif taken from the signboard */
+.hero{min-height:70vh;display:flex;flex-direction:column;justify-content:center;background:conic-gradient(from 135deg at 50% 50%,#14492b 90deg,#0000 0) 100% 0/90px 90px repeat-y,var(--sage)}
+.hero p{max-width:34em}.hero.photo{background:linear-gradient(90deg,#0d2e1be6,#0d2e1b55),var(--img) center/cover;color:#fff}.hero.photo h1{color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:22px}
+.card{border:1px solid #d5e0d1;border-radius:18px;overflow:hidden;background:#fff}.card>div:last-child{padding:18px}
+.ph,.card img{aspect-ratio:4/3;width:100%;object-fit:cover;display:grid;place-items:center;background:var(--sage);color:var(--forest)}
+.shot{padding:0;border-radius:16px;overflow:hidden;background:none}.shot img{display:block;aspect-ratio:4/3;object-fit:cover}
+form{display:grid;gap:14px;max-width:640px}label{font-weight:500;display:grid;gap:4px}input,select,textarea{font:inherit;padding:11px;border:1px solid #9db196;border-radius:10px;width:100%}
+.note{border-left:4px solid var(--gold);padding:10px 16px;background:#fbf7ec}.error{color:#a11;font-weight:700}
+iframe{width:100%;height:340px;border:0;border-radius:18px}
+footer{background:var(--forest);color:#fff;padding:40px 6% 90px}footer a{color:#fff}
+.float{position:fixed;right:16px;bottom:16px;z-index:9;background:#1c8c46;color:#fff;border-radius:40px;padding:13px 20px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px #0004}
+dialog{border:0;border-radius:14px;max-width:94vw;padding:12px}dialog img{display:block;max-height:80vh}dialog::backdrop{background:#000c}
+@media(max-width:900px){#menu{display:block}nav{display:none;width:100%;flex-direction:column;padding:12px 0}nav.open{display:flex}section{padding:40px 5%}.hero{background-size:45px 45px}.hero.photo{background-size:cover}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.hero{align-items:center;text-align:center}.hero .row{justify-content:center}
+.hero .logo{width:min(440px,100%);background:#fff;border-radius:22px;padding:14px;margin-bottom:28px;box-shadow:0 10px 30px #0004}
+.hero.photo{background:linear-gradient(#0d2e1bb0,#0d2e1bcc),var(--img) center/cover}.brand img{width:64px}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- SEO: the title and description appear in Google results. Change them per page. -->
+  <title>Contact | LIKHAYA Bed & Breakfast</title>
+  <meta name="description" content="Phone, WhatsApp, email and map for LIKHAYA Bed & Breakfast, Ngcobo.">
+  <meta property="og:title" content="Contact | LIKHAYA Bed & Breakfast">
+  <meta property="og:image" content="images/sign.jpg">
+  <link rel="icon" href="images/logo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== TOP MENU (same on every page) ===== -->
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/logo.jpg" alt="">
+      <span><b>LIKHAYA</b>Bed &amp; Breakfast</span>
+    </a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a href="faq.html">FAQ</a>
+      <a class="btn gold" href="booking.html">Book your stay</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Contact us</h2>
+      <div class="row">
+        <a class="btn" href="tel:+27723255877">Call 072 3255 877</a>
+        <a class="btn" href="https://wa.me/27723255877?text=Hello%20LIKHAYA%20B%26B%2C%20I%20would%20like%20to%20enquire%20about%20a%20booking." target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn" href="mailto:likhayabnb@gmail.com">Email us</a>
+        <!-- Replace this link with your real Facebook page address -->
+        <a class="btn" href="https://www.facebook.com/search/top?q=Likhaya%20BnB" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <h3 style="margin-top:2em">Send a message</h3>
+      <form id="msg">
+        <label>Your name <input name="name" required></label>
+        <label>Message <textarea name="text" rows="4" required></textarea></label>
+        <button>Open in WhatsApp</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Find us</h2>
+      <p>Msawawa Location, Ngcobo, 5050, Eastern Cape, South Africa</p>
+      <iframe title="Map to LIKHAYA B&amp;B" loading="lazy" src="https://maps.google.com/maps?q=-31.6908201,27.9920906&amp;z=15&amp;output=embed"></iframe>
+      <p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=-31.6908201,27.9920906" target="_blank" rel="noopener">Get directions</a></p>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer>
+    <b>LIKHAYA Bed &amp; Breakfast</b>
+    <p>Msawawa Location, Ngcobo, 5050, Eastern Cape, South Africa</p>
+    <p>
+      <a href="tel:+27723255877">072 3255 877</a> ·
+      <a href="mailto:likhayabnb@gmail.com">likhayabnb@gmail.com</a> ·
+      <a href="https://www.facebook.com/search/top?q=Likhaya%20BnB" target="_blank" rel="noopener">Facebook</a>
+    </p>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a class="float" href="https://wa.me/27723255877?text=Hello%20LIKHAYA%20B%26B%2C%20I%20would%20like%20to%20enquire%20about%20a%20booking." target="_blank" rel="noopener">WhatsApp us</a>
+
+  <!-- Photo viewer (used by the gallery) -->
+  <dialog id="box"><button>Close</button><img alt=""></dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
